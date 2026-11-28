@@ -1,3 +1,13 @@
+因个人原因，本项目作者已无法继续维护本仓库。
+
+推荐使用 xjn 同学维护的 Flutter 版 OneTJ，获得更佳体验：[https://onetj.jkljkluiouio.top/download.html](https://onetj.jkljkluiouio.top/download.html) 
+
+项目仓库：[https://github.com/oierxjn/OneTJ](https://github.com/oierxjn/OneTJ)
+
+感谢同学和老师们一直以来的理解与支持。
+
+---
+
 # OneTJ 同济教务第三方客户端（安卓App）
 
 ## 姊妹项目：OneTJ Web APP（适用于电脑浏览器、iOS、鸿蒙等设备）
